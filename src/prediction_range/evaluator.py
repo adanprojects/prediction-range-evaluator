@@ -305,4 +305,3 @@ def _is_structurally_invalidated(prediction: Prediction, current_price: float) -
         adverse_distance = max(0.0, current_price - prediction.entry_price)
 
     return adverse_distance >= (stop_distance * 0.5)
-

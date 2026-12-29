@@ -186,5 +186,3 @@ class PredictionEvaluation:
             raise ValueError(f"Invalid failure_reason: {self.failure_reason}")
         if self.outcome_type and self.outcome_type not in VALID_OUTCOME_TYPES:
             raise ValueError(f"Invalid outcome_type: {self.outcome_type}")
-
-
